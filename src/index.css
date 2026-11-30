@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-vanta-bg: #09090B;
+  --color-vanta-bg-secondary: #110D10;
+  --color-vanta-wine-deep: #160609;
+  --color-vanta-wine: #650D20;
+  --color-vanta-blood: #B5122B;
+  --color-vanta-bright: #E11D3F;
+  --color-vanta-card: #181316;
+  --color-vanta-elevated: #21191E;
+  --color-vanta-border: #34252B;
+  --color-vanta-text: #FFFFFF;
+  --color-vanta-text-secondary: #B8AEB2;
+  --color-vanta-text-muted: #797177;
+}
+
+@layer base {
+  html {
+    background-color: #09090B;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle crimson atmospheric wave background matching VANTA design language */
+.vanta-hero-glow {
+  background:
+    radial-gradient(ellipse 65% 45% at 72% 42%, rgba(181, 18, 43, 0.24) 0%, rgba(101, 13, 32, 0.14) 42%, rgba(22, 6, 9, 0) 75%),
+    radial-gradient(ellipse 50% 35% at 20% 70%, rgba(101, 13, 32, 0.16) 0%, rgba(9, 9, 11, 0) 70%);
+}
+
+.vanta-cta-glow {
+  background: linear-gradient(180deg, rgba(24, 19, 22, 0.96) 0%, rgba(101, 13, 32, 0.42) 100%);
+}
+
+.vanta-card {
+  background-color: #181316;
+  border: 1px solid #34252B;
+}
+
+.vanta-card-elevated {
+  background-color: #21191E;
+  border: 1px solid #34252B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #34252B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #650D20;
+}
+

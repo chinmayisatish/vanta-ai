@@ -1,0 +1,6 @@
+{
+  "name": "VANTA — AI Voice Interview Practice",
+  "description": "Find Your Voice. Own the Interview. AI-powered voice interview rehearsal platform by Hard Talk Gym.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
